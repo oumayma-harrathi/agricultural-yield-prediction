@@ -1,0 +1,19 @@
+# Fichiers R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Artefacts ML (trop volumineux pour Git)
+*.rds
+*.csv
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Plots
+*.png
+*.pdf
+
+# Shiny
+rsconnect/
